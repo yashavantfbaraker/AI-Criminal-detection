@@ -1,0 +1,6 @@
+{
+  "name": "NetraGraph – AI Criminal Network Analysis System",
+  "description": "Law-enforcement intelligence command center for entity extraction, criminal network graph analysis, suspicious pattern detection, and officer case assignment using synthetic data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
